@@ -13,5 +13,6 @@ struct HardwareVideoDemoApp: App {
         WindowGroup {
             ContentView()
         }
+        .defaultSize(width: 720, height: 580)
     }
 }
